@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+<!-- Dancing Script -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<!-- Custom CSS -->
+<link rel="stylesheet" href="main.css">
+
+<title>Restaurant Landing Page</title>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="home-section" class="hero-section">
+        <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-1 cursive-font" href="#">Savor</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item mx-3">
+                    <a class="nav-link text-white fw-medium active" aria-current="page" href="#home-section">HOME</a>
+                </li>
+                <li class="nav-item mx-3">
+                    <a class="nav-link text-white fw-medium" href="#menu-section">MENU</a>
+                </li>
+                <li class="nav-item mx-3">
+                    <a class="nav-link text-white fw-medium" href="#about-section">ABOUT</a>
+                </li>
+                <li class="nav-item mx-3">
+                    <a class="nav-link text-white fw-medium" href="#book-table-section">BOOK TABLE</a>
+                </li>
+                <li class="nav-item mx-3">
+                    <a class="nav-link text-white fw-medium" href="#faq-section">FAQ</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav d-flex flex-row align-items-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#signInModal">
+                        <i class="bi bi-box-arrow-in-right text-white fs-3 fw-bold"></i>
+                    </a>
+                </li>
+                <li class="nav-item ms-3">
+                    <a href="#" class="btn btn-warning text-white py-2 px-5 rounded-pill">
+                        Order Online</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+        </nav>
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators d-flex align-items-center">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0"
+                    class="active border border-0 rounded-circle me-2" aria-current="true"
+                    aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                    class="border border-0 rounded-circle me-2" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                    class="border border-0 rounded-circle me-2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+    <div class="carousel-item active">
+        <div class="carousel-caption d-flex align-items-center start-0 end-0 text-start h-100 w-100 mb-3">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12 col-md-6 text-start">
+                        <h1 class="display-5 fw-bold cursive-font">Fast Food Restaurant</h1>
+                        <p class="fs-5">Discover a culinary journey where every dish is crafted with passion and precision. Experience the taste of excellence with our exquisite menu, designed to delight every palate.</p>
+                        <a href="#" class="btn btn-warning text-light py-2 px-5 rounded-pill">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>  
+    <div class="carousel-item">
+        <div class="carousel-caption d-flex align-items-center start-0 end-0 text-start h-100 w-100 mb-3">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12 col-md-6 text-start">
+                        <h1 class="display-5 fw-bold cursive-font">Quality Ingredients</h1>
+                        <p class="fs-5">We use only the finest ingredients sourced from trusted suppliers to ensure every dish meets our high standards of quality and taste.</p>
+                        <a href="#" class="btn btn-warning text-light py-2 px-5 rounded-pill">View Menu</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="carousel-item">
+        <div class="carousel-caption d-flex align-items-center start-0 end-0 text-start h-100 w-100 mb-3">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12 col-md-6 text-start">
+                        <h1 class="display-5 fw-bold cursive-font">Perfect Atmosphere</h1>
+                        <p class="fs-5">Enjoy your meal in our carefully designed space that combines comfort with elegance, creating the perfect setting for any occasion.</p>
+                        <a href="#" class="btn btn-warning text-light py-2 px-5 rounded-pill">Book Table</a>
+                    </div>
+                </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+<br>
+<br>
+<section class="container pe-5">
+    <div class="row g-4 justify-content-center">
+        <div class="col-lg-6 col-12">
+            <div class="card bg-dark text-white p-4 d-flex flex-column flex-md-row align-items-center">
+                <div class="offer-image border border-warning border-5 rounded-circle overflow-hidden">
+                    <img src="Border.png" alt="Tasty Thursdays" class="menu-img img-fluid object-fit-cover">
+                </div>
+                <div class="ms-md-4 mt-4 mt-md-2">
+                    <h3 class="cursive-font">Tasty Thursdays</h3>
+                    <h2 class="display-5 cursive-font">20%
+                        <span class="fs-5 text-white">Off</span>
+                    </h2>
+                    <a href="#" class="btn btn-warning text-light py-2 px-4 rounded-pill mt-2">
+                        Order Now <i class="bi bi-basket3-fill fs-5 ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 col-12">
+            <div class="card bg-dark text-white p-4 d-flex flex-column flex-md-row align-items-center">
+                <div class="offer-image border border-warning border-5 rounded-circle overflow-hidden">
+                    <img src="Pizza Days.png" alt="Pizza Days" class="menu-img img-fluid object-fit-cover">
+                </div>
+                <div class="ms-md-4 mt-4 mt-md-2">
+                    <h3 class="cursive-font">Pizza Days</h3>
+                    <h2 class="display-5 cursive-font">15%
+                        <span class="fs-5 text-white">Off</span>
+                    </h2>
+                    <a href="#" class="btn btn-warning text-light py-2 px-4 rounded-pill mt-2">
+                        Order Now <i class="bi bi-basket3-fill fs-5 ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="menu-section" class="container mt-5">
+    <h2 class="text-center mb-4">Our Menu</h2>
+    <ul class="nav nav-tabs justify-content-center mb-4" id="menuTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+            <a class="nav-link active" id="burgers-tab" data-bs-toggle="tab" href="#burgers" role="tab" aria-controls="burgers" aria-selected="true">Burgers</a>
+        </li>
+        <li class="nav-item" role="presentation">
+            <a class="nav-link" id="pizzas-tab" data-bs-toggle="tab" href="#pizzas" role="tab" aria-controls="pizzas" aria-selected="false">Pizzas</a>
+        </li>
+        <li class="nav-item" role="presentation">
+            <a class="nav-link" id="pastas-tab" data-bs-toggle="tab" href="#pastas" role="tab" aria-controls="pastas" aria-selected="false">Pastas</a>
+        </li>
+        <li class="nav-item" role="presentation">
+            <a class="nav-link" id="fries-tab" data-bs-toggle="tab" href="#fries" role="tab" aria-controls="fries" aria-selected="false">Fries</a>
+        </li>
+    </ul>
+    <div class="tab-content" id="menuTabContent">
+        <div class="tab-pane fade show active" id="burgers" role="tabpanel" aria-labelledby="burgers-tab">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="data:image/jpeg;base64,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" class="menu-img" alt="Burger 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Burger 1</h5>
+                            <p class="card-text">Description of Burger 1.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ45LXazEHq4lS13wreLZtuUwXmOqzAdOEI8Q&s" class="menu-img card-img-top" alt="Burger 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Burger 2</h5>
+                            <p class="card-text">Description of Burger 2.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://instafood.com.ua/images/full_blog/xburger-xl-ish-5c546b5b224cbpngq1550565473pagespeedicfppnj4umja-5dd7ac2fbf322.png?1609925666" class="menu-img card-img-top" alt="Burger 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Burger 3</h5>
+                            <p class="card-text">Description of Burger 3.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://contrabanda.kiev.ua/media/catalog/product/cache/1/small_image/600x/17f82f742ffe127f42dca9de82fb58b1/e/l/elc.jpg" class="menu-img card-img-top" alt="Burger 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Burger 4</h5>
+                            <p class="card-text">Description of Burger 4.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tab-pane fade" id="pizzas" role="tabpanel" aria-labelledby="pizzas-tab">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://pizzaman27.ru/images/articles/%D0%9D%D0%B5%D0%B0%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F.jpg" class="menu-img card-img-top" alt="Pizza 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Pizza 1</h5>
+                            <p class="card-text">Description of Pizza 1.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://roll-club.kh.ua/wp-content/uploads/2021/06/pizza.jpg" class="menu-img card-img-top" alt="Pizza 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Pizza 2</h5>
+                            <p class="card-text">Description of Pizza 2.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTysly8jSjvVoMbx-riKUVdNvCVL8x1oj3bWQ&s" class="menu-img card-img-top" alt="Pizza 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Pizza 3</h5>
+                            <p class="card-text">Description of Pizza 3.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://pizza.od.ua/upload/resize_cache/webp/upload/iblock/c38/c3892880079c75e426a603d95ba7d874.webp" class="menu-img card-img-top" alt="Pizza 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Pizza 4</h5>
+                            <p class="card-text">Description of Pizza 4.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tab-pane fade" id="pastas" role="tabpanel" aria-labelledby="pastas-tab">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://freshday.ru/image/cache/catalog/raznye-vidy-italyanskoy-pasty-1152x768.webp" class="menu-img card-img-top" alt="Pasta 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Pasta 1</h5>
+                            <p class="card-text">Description of Pasta 1.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="Pizza Days.png" class="menu-img card-img-top" alt="Pasta 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Pasta 2</h5>
+                            <p class="card-text">Description of Pasta 2.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://www.russianfood.com/dycontent/images_upl/669/big_668161.jpg" class="menu-img card-img-top" alt="Pasta 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Pasta 3</h5>
+                            <p class="card-text">Description of Pasta 3.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToGG40D6M-8-CE7Vx-KJ8RTCBuw8_7LZ-NAw&s" class="menu-img card-img-top" alt="Pasta 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Pasta 4</h5>
+                            <p class="card-text">Description of Pasta 4.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tab-pane fade" id="fries" role="tabpanel" aria-labelledby="fries-tab">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://eco-buffet.com/wp-content/uploads/2024/04/kartofel-fry.jpg" class="menu-img card-img-top" alt="Fries 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Fries 1</h5>
+                            <p class="card-text">Description of Fries 1.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://vova.ua/wp-content/uploads/2016/02/kak-prygotovyt-fri.jpg" class="menu-img card-img-top" alt="Fries 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Fries 2</h5>
+                            <p class="card-text">Description of Fries 2.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSoTrdZxZeGsWoSALe7AGs49BzhpQ4Fb4xAQ&s" class="menu-img card-img-top" alt="Fries 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Fries 3</h5>
+                            <p class="card-text">Description of Fries 3.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://www.chefmarket.ru/blog/wp-content/uploads/2018/05/3_1524290681_3d8bd.jpg" class="menu-img card-img-top" alt="Fries 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Fries 4</h5>
+                            <p class="card-text">Description of Fries 4.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<br><br>
+<section id="about-section" class="bg-dark text-white" style="min-height: 70vh;">
+    <div class="container py-5">
+        <div class="row align-items-center g-4">
+            <div class="col-12 col-md-6 text-center order-2 order-md-1">
+                <img src="Burger.png" alt="Burger" class="img-fluid" style="max-width: 300px;">
+            </div>
+            <div class="col-12 col-md-6 order-1 order-md-2">
+                <h2 class="display-5 fw-bold cursive-font mb-4 text-center text-md-start">
+                    We Are Savor
+                </h2>
+                <p class="mt-4">At Savor, we believe that food is not just about sustenance;
+                it's an experience. Our chefs meticulously select the finest local ingredients to create dishes that are both comforting and innovative. We are dedicated to providing a warm and inviting atmosphere where every guest feels like family
+                </p>
+                <a href="#" class="btn btn-warning py-2 px-5 text-light rounded-pill">
+                    Read More
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="book-table-section">
+    <div class="container py-5">
+        <h2 class="text-center display-5 fw-bold cursive-font mb-4">Book A Table</h2>
+        <div class="row g-4 align-items-stretch">
+            <div class="col-12 col-md-6 d-flex">
+                <form class="w-100 h-100 d-flex flex-column justify-content-start">
+                    <div class="mb-3">
+                        <input type="text" class="form-control p-2" placeholder="Your Name">
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control p-2" placeholder="Phone Number">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control p-2" placeholder="Your Email">
+                    </div>
+                    <div class="mb-3">
+                        <select class="form-select p-2">
+                            <option selected>How many persons?</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <input type="date" class="form-control p-2">
+                    </div>
+                    <button type="submit" class="btn btn-warning py-2 text-light rounded-pill">
+                        BOOK NOW
+                    </button>
+                </form>
+            </div>
+            <div class="col-12 col-md-6 d-flex">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.404286121703!2d73.9904791845942413d40.748440379328225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2593b4f620f3d%3A0x6b1c0a1a0b1c0a1a!2sEmpire%20State%20Building!5e0!3m2!1sen!2sua!4v1628164052345!5m2!1sen!2sua"
+                    class="border-0 rounded-3 w-100 h-100" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="faq-section" class="bg-dark text-white">
+    <div class="container py-5">
+        <h2 class="text-center display-5 fw-bold cursive-font mb-4">FAQ</h2>
+        <div class="accordion accordion-flush" id="faqAccordion" data-bs-theme="dark">
+            <div class="accordion-item mb-2">
+    <h2 class="accordion-header" id="flush-headingOne">
+        <button class="accordion-button collapsed rounded" type="button"
+            data-bs-toggle="collapse" data-bs-target="#flush-collapseOne"
+            aria-expanded="false" aria-controls="flush-collapseOne">
+            How do I place an order online?
+        </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse"
+        aria-labelledby="flush-headingOne" data-bs-parent="#faqAccordion">
+        <div class="accordion-body rounded">
+            To place an order, simply navigate to the "Order Online" button in the top right corner of the page. You will be redirected to our online ordering platform where you can browse our menu, customize your order, and complete your purchase securely.
+</div>
+</div>
+</div>
+
+
+<footer class="footer-section bg-dark text-light">
+    <div class="container py-5">
+        <div class="row mb-4">
+            <div class="col-md-4 mb-4 mb-md-0 text-center">
+                <h3 class="fw-bold cursive-font mb-3">Contact Us</h3>
+                <p class="mb-2"><i class="bi bi-geo-alt-fill me-2"></i> Location</p>
+                <p class="mb-2"><i class="bi bi-telephone-fill me-2"></i> Call +01 1234567890</p>
+                <p class="mb-0"><i class="bi bi-envelope-fill me-2"></i> info@savor.com</p>
+            </div>
+            <div class="col-md-4 mb-4 mb-md-0 text-center">
+                <h1 class="fw-bold cursive-font mb-3">Savor</h1>
+                <p class="mb-3">A journey of taste, a celebration of flavor. Savor is more than just a restaurant; it's a destination where delicious food and great memories are made.</p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-light fs-5"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-light fs-5"><i class="bi bi-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4 mb-md-0 text-center">
+                <h3 class="fw-bold cursive-font mb-3">Opening Hours</h3>
+                <p class="mb-2">Monday - Sunday</p>
+                <p class="mb-0">10:00 AM - 10:00 PM</p>
+            </div>
+        </div>
+        <div class="row mt-5">
+            <div class="col-12 text-center small">
+                <p class="mb-1">© 2025 All Rights Reserved By Savor By Kozlovski Kostiantyn</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<a href="#home-section" id="backToTopBtn" class="btn btn-warning rounded-circle position-fixed bottom-0 end-0 m-3 d-none" role="button">
+    <i class="bi bi-chevron-up fs-4 text-light"></i>
+</a>
+
+<script>
+let backToTopBtn = document.getElementById("backToTopBtn");
+window.onscroll = function () {
+if (document.body.scrollTop > 100 ||
+document.documentElement.scrollTop > 100) {
+
+backToTopBtn.classList.remove("d-none");
+backToTopBtn.classList.add("d-block");
+} else {
+    backToTopBtn.classList.remove("d-block");
+    backToTopBtn.classList.add("d-none");
+}
+};
+</script>
+
+
+<script>
+function showMenu(category) {
+    const allCategories = document.querySelectorAll('.menu-category');
+    allCategories.forEach((div) => {
+        div.style.display = 'none';
+    });
+    const selectedCategory = document.getElementById(category);
+    selectedCategory.style.display = 'block';
+}
+
+// Initialize by showing the burgers menu
+showMenu('burgers');
+</script>
+
+</body>
+</html>
